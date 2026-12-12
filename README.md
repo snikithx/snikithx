@@ -1,4 +1,4 @@
-# snikix
+
 
 <h1 align="center">✨ Hey, I'm Snikitha! ✨</h1>
 
