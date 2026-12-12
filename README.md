@@ -37,7 +37,7 @@ A project I'm working on and excited to share.
 ## 🌐 Connect With Me
 
 - 💬 [Discord](https://discord.com/users/1545050642584707092)
-- 🌍 [My Portfolio](https://snikitha073-crypto.github.io/snikitha-portfolio/)
+- 🌍 [My Portfolio]- 🌍 [My Portfolio](https://snikithx.github.io/snikitha-portfolio/)
 
 ---
 
