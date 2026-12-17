@@ -18,6 +18,21 @@
 - 🎓 Currently exploring technology and creative projects.
 - 💡 Interested in coding, design and building things.
 - 🌱 Always curious and excited to learn.
+  
+<h2 align="center">𝕺𝖇𝖘𝖊𝖘𝖘𝖊𝖉 𝖂𝖎𝖙𝖍 𝕸𝖚𝖘𝖎𝖈 🥀</h2>
+
+<p align="center">
+  <i>Some feelings can only be heard, never explained.</i>
+</p>
+
+<p align="center">
+  <img src="./gothic_music_player.gif" width="650" alt="My favourite song - Samiho Na X Sahiba"/>
+</p>
+
+<p align="center">
+  ♫ <b>Samiho Na X Sahiba</b> — Legend Jxxt ♫
+</p>
+
 
 ## 💻 Skills & Technologies
 
