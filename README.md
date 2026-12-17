@@ -31,6 +31,12 @@
 - 🎓 Currently exploring technology and creative projects.
 - 💡 Interested in coding, design and building things.
 - 🌱 Always curious and excited to learn.
+
+  
+<p align="center">
+  <img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="25"/>
+</p>
+
   
 <h2 align="center">𝕺𝖇𝖘𝖊𝖘𝖘𝖊𝖉 𝖂𝖎𝖙𝖍 𝕸𝖚𝖘𝖎𝖈 🥀</h2>
 
