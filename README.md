@@ -23,6 +23,8 @@
   <img src="pixel_black_cat.gif"
        width="120" alt="My little black cat"/>
 </p>
+
+
 ## 🌟 About Me
 
 - 👋 Hi! I'm **Snikitha Bella**.
