@@ -14,13 +14,13 @@
 
 <!-- ANIMATED NIGHT SKY -->
 <p align="center">
-  <img src="./assets/animated_gothic_night_sky.gif"
+  <img src="animated_gothic_night_sky.gif"
        width="100%" alt="Animated gothic night sky"/>
 </p>
 
 <!-- LITTLE CAT MASCOT -->
 <p align="right">
-  <img src="./assets/pixel_black_cat.gif"
+  <img src="pixel_black_cat.gif"
        width="120" alt="My little black cat"/>
 </p>
 
