@@ -78,7 +78,7 @@ A project I'm working on and excited to share.
 
 - 💬 [Discord](https://discord.com/users/1545050642584707092)
 -  🌍 [My Portfolio](https://snikithx.github.io/snikitha-portfolio/)
--  - 🌙 [About Me](https://snikithx.github.io/About-me/)
+- 🌙 [About Me](https://snikithx.github.io/About-me/)
 
 ---
 
