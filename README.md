@@ -61,7 +61,7 @@
 
 ## 💻 My Project
 
-### ✨ VOXORA
+### ✨ RASAVELLE
 
 A project I'm working on and excited to share.
 
