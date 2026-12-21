@@ -65,7 +65,7 @@
 
 A project I'm working on and excited to share.
 
-🔗 [Explore VOXORA](https://debateverse.hatchable.site)
+🔗 [Explore RASAVELLE](https://snikithx.github.io/Rasavelle/)
 
 ## 🛠️ Interests
 
